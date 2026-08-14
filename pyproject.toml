@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "cli-gnome-extension-manager"
-version = "0.0.0"
+version = "1.0.0"
 description = "Install, enable and disable GNOME shell extensions from the shell."
 readme = "README.md"
 requires-python = ">=3.10"
