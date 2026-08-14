@@ -1,0 +1,4 @@
+git@github.com:kevinveenbirkenbach/cli-gnome-extension-manager.git
+ssh://git@git.veen.world:2201/kevinveenbirkenbach/cli-gnome-extension-manager.git
+ssh://git@code.infinito.nexus:2201/kevinveenbirkenbach/cli-gnome-extension-manager.git
+https://pypi.org/project/cli-gnome-extension-manager/
